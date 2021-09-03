@@ -5,7 +5,7 @@ Here you will find _almost_ everything you need to get going on developing softw
 
 ### [Development Guiding Principles](https://github.com/packbionics/jetleg/wiki/Development-Guiding-Principles)
 
-### Setting up your development environment
+### [Setting up your development environment](https://github.com/packbionics/jetleg/wiki/Setting-up-your-development-environment)
 
 ### Git and GitHub
 
