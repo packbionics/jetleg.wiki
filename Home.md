@@ -3,7 +3,7 @@ Welcome to the JetLeg software wiki 💻👀
 
 Here you will find _almost_ everything you need to get going on developing software for our prosthetic leg. **Good luck!**
 
-## Development guidelines
+## [Development Guiding Principles](https://github.com/packbionics/jetleg/wiki/Development-Guiding-Principles)
 
 ## Setting up your development environment
 
