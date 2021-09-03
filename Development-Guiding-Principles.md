@@ -1,5 +1,3 @@
-# Pack Bionics Software Development Guiding Principles
-
 ## Overview
 * Progress is organized into weeklong "sprints"
 * During each sprint, tasks are assigned/created on ClickUp
