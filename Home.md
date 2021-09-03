@@ -1,0 +1,18 @@
+# JetLeg Software Wiki
+Welcome to the JetLeg software wiki 💻👀
+
+Here you will find _almost_ everything you need to get going on developing software for our prosthetic leg. **Good luck!**
+
+## Development guidelines
+
+## Setting up your development environment
+
+## Git and GitHub
+
+## Docker
+
+## The Jetson Nano
+
+## ROS2 Foxy
+
+## Deploying code to Jetson Nano
