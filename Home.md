@@ -7,7 +7,7 @@ Here you will find _almost_ everything you need to get going on developing softw
 
 ### [Setting up your development environment](https://github.com/packbionics/jetleg/wiki/Setting-up-your-development-environment)
 
-### Git and GitHub
+### [Git and GitHub](https://github.com/packbionics/jetleg/wiki/Git-and-GitHub)
 
 ### Docker
 
