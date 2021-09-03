@@ -9,10 +9,10 @@ Here you will find _almost_ everything you need to get going on developing softw
 
 ### [Git and GitHub](https://github.com/packbionics/jetleg/wiki/Git-and-GitHub)
 
-### Docker
+### [Docker](https://github.com/packbionics/jetleg/wiki/Docker)
 
-### The Jetson Nano
+### [The Jetson Nano]
 
-### ROS2 Foxy
+### [ROS2 Foxy]
 
-### Deploying code to Jetson Nano
+### [Deploying code to Jetson Nano]
