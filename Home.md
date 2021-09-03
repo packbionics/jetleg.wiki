@@ -3,16 +3,16 @@ Welcome to the JetLeg software wiki 💻👀
 
 Here you will find _almost_ everything you need to get going on developing software for our prosthetic leg. **Good luck!**
 
-## [Development Guiding Principles](https://github.com/packbionics/jetleg/wiki/Development-Guiding-Principles)
+### [Development Guiding Principles](https://github.com/packbionics/jetleg/wiki/Development-Guiding-Principles)
 
-## Setting up your development environment
+### Setting up your development environment
 
-## Git and GitHub
+### Git and GitHub
 
-## Docker
+### Docker
 
-## The Jetson Nano
+### The Jetson Nano
 
-## ROS2 Foxy
+### ROS2 Foxy
 
-## Deploying code to Jetson Nano
+### Deploying code to Jetson Nano
