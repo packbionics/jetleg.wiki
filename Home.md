@@ -17,4 +17,4 @@ Here you will find _almost_ everything you need to get going on developing softw
 
 ### [Deploying code to Jetson Nano]
 
-### [How to Edit This Wiki]
+### [How to Edit This Wiki](https://github.com/packbionics/jetleg/wiki/How-to-Edit-This-Wiki)
