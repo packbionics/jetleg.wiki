@@ -21,5 +21,11 @@ Upload images by creating a GitHub issue, dragging image into comment, and copyi
 
 This is a linear equation, rendered in beautiful LaTeX:
 
-<img align="center" src="https://latex.codecogs.com/gif.latex?f%28x%29%20%3D%20ax&plus;b
-">
+<p align="center">
+  <img width=150 src="https://latex.codecogs.com/gif.latex?f%28x%29%20%3D%20ax&plus;b">
+</p>
+
+To make this LaTeX image:
+* First go to [CodeCogs](https://www.codecogs.com/latex/eqneditor.php)
+* Write equation in LaTeX
+* On the bottom there is a dropdown for the links to this equation. Select the "URL" option and copy the URL
