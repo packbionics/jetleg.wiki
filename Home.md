@@ -1,5 +1,5 @@
 # JetLeg Software Wiki
-Welcome to the JetLeg software wiki 💻👀
+Welcome to the JetLeg software wiki 💻 👀
 
 Here you will find _almost_ everything you need to get going on developing software for our prosthetic leg. **Good luck!**
 
