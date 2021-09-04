@@ -35,12 +35,12 @@ If you already have Ubuntu 20.04 or you are using macOS, skip to [Git/GitHub](ht
 * Once everything is installed, you will need to remove the USB and reboot the machine
 
 6. __Closing Remarks__
-* Now that you have installed dual boot, you will need to specify your operating system upon each restart.
+* Now that you have installed dual boot :fireworks: , you will need to specify your operating system upon each restart.
 * Every time the machine boots, the GRUB menu will prompt you to select the operating system
 * Sometimes Windows does weird stuff and your GRUB menu disappears, leaving you with only Windows boot option.  
-  To fix, type the [following](https://askubuntu.com/a/1029386) into an Administrator Command Prompt:
+  To fix, type the [following](https://askubuntu.com/a/1029386) into an Windows Administrator Command Prompt:  
   ```bcdedit /set {bootmgr} path \EFI\ubuntu\grubx64.efi```
-* Dual booting cause weird stuff to happen with Windows time. To fix, run the [following](https://askubuntu.com/a/1126332) in the terminal:  
+* Dual booting causes weird stuff to happen with Windows time. To fix, run the [following](https://askubuntu.com/a/1126332) in the terminal:  
   ```sudo timedatectl set-local-rtc 1 --adjust-system-clock```
 
 ## Git/GitHub
