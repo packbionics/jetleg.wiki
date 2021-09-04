@@ -19,9 +19,9 @@ Upload images by creating a GitHub issue, dragging image into comment, and copyi
 
 ## LaTeX Usage:
 
-This is a linear equation, written in beautiful LaTeX:
+This is a linear equation, rendered in beautiful LaTeX:
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x)=ax\+b
+[f1]: https://latex.codecogs.com/gif.latex?f%28x%29%20%3D%20ax&plus;b
 
