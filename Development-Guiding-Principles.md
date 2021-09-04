@@ -25,7 +25,7 @@
     |    |
     |    |- Be sure to test your code
     |    |
-    |    |- Initiate a pull request to the main branch, 
+    |    |- Initiate a pull request to the main branch
     |   /
     |  /
     | /
