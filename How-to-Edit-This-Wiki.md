@@ -21,7 +21,5 @@ Upload images by creating a GitHub issue, dragging image into comment, and copyi
 
 This is a linear equation, rendered in beautiful LaTeX:
 
-![f1]
-
-[f1]: https://latex.codecogs.com/gif.latex?f%28x%29%20%3D%20ax&plus;b
-
+<img align="center" src="https://latex.codecogs.com/gif.latex?f%28x%29%20%3D%20ax&plus;b
+">
