@@ -1,6 +1,6 @@
 ## Use h2 Headings for your main subsections.
 
-Open this post in "Write" mode to see markdown in action
+Open this post in "Write" mode to see Markdown in action
 
 [Use links for cool links](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
