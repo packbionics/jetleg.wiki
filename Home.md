@@ -9,7 +9,7 @@ Here you will find _almost_ everything you need to get going on developing softw
 
 ### [Git and GitHub](https://github.com/packbionics/jetleg/wiki/Git-and-GitHub)
 
-### [Docker](https://github.com/packbionics/jetleg/wiki/Docker)
+### [Containerization and Docker](https://github.com/packbionics/jetleg/wiki/Docker)
 
 ### [The Jetson Nano]
 
