@@ -63,6 +63,8 @@ Try modifying ```test.txt``` in git-practice by adding your favorite food 🍰
 
 Save the file, and in the terminal run  ```git status```
 
+![](https://user-images.githubusercontent.com/59701038/132391146-92465ea2-6c6f-4a78-a32c-7d1284d0bc7e.png)
+
 It should say something about untracked files. If you want to include your changes the next time you share your repository, you should run
 
 ```git add .```
