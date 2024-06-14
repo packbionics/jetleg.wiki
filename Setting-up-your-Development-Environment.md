@@ -3,7 +3,7 @@ macOS *may* work as well, but Windows users should consider dual-booting Ubuntu 
 
 If you already have Ubuntu 22.04 or you are using macOS, skip to [Git/GitHub](https://github.com/packbionics/jetleg/wiki/Setting-up-your-development-environment#gitgithub)
 
-## Linux Environment Setup
+## Set Up Linux Environment
 
 We advise choosing 1 of 3 methods of running Ubuntu on your system:
 
@@ -36,4 +36,5 @@ sudo cat ~/.ssh/id_rsa.pub
 If you do not like messing around the terminal with Git, you can also install nifty Git Clients such as Sublime Merge, GitHub Desktop, etc.
 
 ## Docker
-1. [To install Docker, follow the instructions :)](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
+
+We use Docker to easily package our software to run on the Jetson Nano as well as to set up a consistent testing environment. [To install Docker, follow the instructions :)](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
