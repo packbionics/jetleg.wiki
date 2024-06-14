@@ -11,6 +11,10 @@ We advise choosing 1 of 3 methods of running Ubuntu on your system:
 2. Set up a virtual machine running Linux (Most Versatile)
 3. Run your development environment in a Docker container (most limiting)
 
+## Install ROS
+
+To facilitate communication between the separate components of the Jetleg software architecure, we use [ROS 2 Humble](http://docs.ros.org/en/humble/). Please follow the tutorial for installing Humble found [here](http://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html).
+
 ## Git/GitHub
 Git should already be installed on Ubuntu.
 One should generate ssh keys to allow for pushing on the terminal:
